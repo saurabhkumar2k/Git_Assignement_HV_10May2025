@@ -78,6 +78,47 @@ i. Try force deleting a branch (create a dummy branch for this)
 <img width="1322" height="911" alt="image" src="https://github.com/user-attachments/assets/2aba9b90-5ea0-4d7f-960c-b413d00eea27" />
 <img width="1365" height="737" alt="image" src="https://github.com/user-attachments/assets/aeee8d4e-7086-45d5-9158-ed1b0f43c85a" />
 
+# Question 4: Handling Errors (Stash, Reset, Revert) Objective
+**Steps Taken:**
+a. Make changes to app.py but do NOT commit
+   print("Not commotting changes for question 4")
+b. Stash the changes (include untracked files)
+   touch notes.txt ----(Create an Untracked File)
+   git stash -u    ----(Stash Changes Including Untracked Files)
+   git status      ----(Verify Working Directory)
+c. Check stash list
+   git stash list  
+d. Apply the stashed changes back
+   git stash apply
+e. Commit the changes
+   git add .
+   git commit -m "Added buggy function for question 4"
+f. Make another commit with incorrect code in app.py
+   def wrong_logic():
+    return "Incorrect Feature"
+    -----------------
+   git add .
+   git commit -m "Added incorrect logic"
+   
+g. Undo the last commit using reset
+   git reset --soft HEAD~1
+h. Make another commit
+   def subtract(a, b):
+    return a - b
+    ---------------------
+   git add .
+   git commit -m "Added subtract function"
 
+i. Undo a commit using revert (create a new reversing commit)
+   git log --oneline
+   git revert 6ba90a8
+   **Screen Shot**
+   <img width="1492" height="415" alt="image" src="https://github.com/user-attachments/assets/2d716bba-d04c-427c-bf31-23da726e2f62" />
+
+   <img width="1248" height="907" alt="image" src="https://github.com/user-attachments/assets/348ab5a3-5edb-4b97-9446-b69c1666aa62" />
+   <img width="1465" height="567" alt="image" src="https://github.com/user-attachments/assets/10232704-91cd-4eee-be18-cf8fb9456f08" />
+   <img width="1481" height="591" alt="image" src="https://github.com/user-attachments/assets/a8650846-f02a-47b5-b89e-856d57909cf1" />
+
+   
 
    
