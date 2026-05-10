@@ -45,4 +45,39 @@ i. View compact (one-line) history
 **Screen Shot**
 <img width="1268" height="907" alt="image" src="https://github.com/user-attachments/assets/df042739-af70-4326-b612-0c3c80276062" />
 
+# Question 3: Branching & Feature Development Objective
+**Steps Taken:**
+a. Create a new branch (e.g., feature-update)
+   git branch (Checking active branch i.e main)
+   git branch feature-update
+b. Switch to the new branch
+   git checkout feature-update
+c. Modify app.py with new feature logic
+   print("Modified version for question 3")
+d. Stage and commit the changes
+   git status (Checking changes)
+   git add app.py (Stage changes)
+   git commit -m "Modify file for question 3" (Commit Changes)
+e. Switch Back to Main Branch
+   git checkout main
+f. Merge Feature Branch into Main
+   git merge feature-update
+g. Verify changes are merged
+   git log --oneline (Check commit history)
+   cat app.py (Verify file content)
+h. Delete the branch safely
+   git branch -d feature-update
+i. Try force deleting a branch (create a dummy branch for this)
+   git checkout -b dummy-branch (dummy branch)
+   print("Dummy branch testing") (Added temporary changed in app.py)
+   git add .
+   git commit -m "Dummy branch commit" (Commit dummy changes)
+   git checkout main (Switch back to main)
+   git branch -D dummy-branch (Force delete branch)
+**Screen Shot**
+<img width="1322" height="911" alt="image" src="https://github.com/user-attachments/assets/2aba9b90-5ea0-4d7f-960c-b413d00eea27" />
+<img width="1365" height="737" alt="image" src="https://github.com/user-attachments/assets/aeee8d4e-7086-45d5-9158-ed1b0f43c85a" />
+
+
+
    
